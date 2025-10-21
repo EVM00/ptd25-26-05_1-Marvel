@@ -1,0 +1,56 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    border-collapse: collapse;
+}
+
+main {
+    width: 92%;
+    margin-left: 4%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+
+
+.tit {
+    text-align: center;
+    font-weight: bolder;
+    border: 2px solid slateblue;
+    background-color: rgb(35, 48, 61);
+    color: aliceblue;
+    padding-top: 1%;
+    /* margin-bottom: 1%; */
+}
+
+.ofertas {
+    padding-top: 1.5%;
+    padding-bottom: 1.5%;
+    display: block;
+    font-weight: lighter;
+    font-size: medium;
+}
+
+img {
+    width: 150px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  padding: 10px;
+}
+.container > div {
+  background-color: rgb(35, 48, 61);
+  border: 10px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 30px;
+  color: aliceblue;
+  text-align: center;
+}
+
+.imagen {
+    display: block;
+    padding-bottom: 5%;
+}
